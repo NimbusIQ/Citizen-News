@@ -1,0 +1,6 @@
+{
+  "name": "News Summary Commute Companion",
+  "description": "Generate a personalized, humorous audio summary of news articles in the style of Mystery Science Theater 3000.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
